@@ -1,0 +1,17 @@
+//CREATE TABLE cliente (
+//        id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+//        nome VARCHAR(100) NOT NULL,
+//cpf VARCHAR(14) NOT NULL UNIQUE
+//);
+
+//CREATE TABLE conta (
+//        id INT PRIMARY KEY NOT NULL AUTO_INCREMENT,
+//        numConta INT NOT NULL UNIQUE,
+//        tipo ENUM('CORRENTE', 'POUPANCA') NOT NULL DEFAULT 'CORRENTE',
+//saldo DECIMAL(10, 2) NOT NULL DEFAULT 0.00,
+//cliente_id INT NOT NULL,
+//
+//CONSTRAINT fk_conta_cliente
+//FOREIGN KEY (cliente_id) REFERENCES cliente(id)
+//ON DELETE CASCADE
+//);
