@@ -1,3 +1,10 @@
+//Grupo:
+//Alisson da Silva Pereira			  Matrícula: 2615050052
+//João Gustavo Mendonça Nascimento	  Matrícula: 2615050034
+//José Belmont Neto                   Matrícula: 2615050065
+//Richard Emmanuel Alves de Castro    Matrícula: 2615050002
+
+
 package projetoFinal;
 
 import java.util.Scanner;
